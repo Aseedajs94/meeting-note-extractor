@@ -1,0 +1,29 @@
+# Core web framework
+streamlit==1.29.0
+
+# Audio processing and transcription
+faster-whisper
+pydub==0.25.1
+pyaudio==0.2.11
+
+# AI and NLP
+requests==2.31.0
+
+# Document export
+python-docx==0.8.11
+pandas==2.1.4
+openpyxl==3.1.2
+
+# YouTube and video processing
+yt-dlp==2023.12.30
+ffmpeg-python==0.2.0
+
+# Configuration
+python-dotenv==1.0.0
+
+# Performance optimizations
+numba==0.58.1
+librosa==0.10.1
+
+# File handling
+python-multipart==0.0.6
